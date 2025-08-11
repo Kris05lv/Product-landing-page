@@ -57,6 +57,3 @@ This project fulfills the following user stories:
 └── README.md
 ```
 
-## Author
-
-Created as part of the FreeCodeCamp Responsive Web Design Certification
